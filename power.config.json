@@ -1,0 +1,12 @@
+{
+  "appId": "0894336a-b884-4b25-afcb-b38362efbab4",
+  "appDisplayName": "Lager Notifikationssystem",
+  "description": null,
+  "environmentId": "Default-5a076fef-8389-4637-b9fa-de68b41b27a4",
+  "buildPath": "dist",
+  "buildEntryPoint": "index.html",
+  "logoPath": "Default",
+  "localAppUrl": "http://localhost:3000/",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}
