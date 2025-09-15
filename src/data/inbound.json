@@ -1,0 +1,86 @@
+[
+  {
+    "id": "inb-001",
+    "productId": "prod-001",
+    "qty": 100,
+    "eta": "2025-01-20"
+  },
+  {
+    "id": "inb-002",
+    "productId": "prod-003",
+    "qty": 50,
+    "eta": "2025-01-18"
+  },
+  {
+    "id": "inb-003",
+    "productId": "prod-005",
+    "qty": 25,
+    "eta": "2025-01-25"
+  },
+  {
+    "id": "inb-004",
+    "productId": "prod-007",
+    "qty": 200,
+    "eta": "2025-01-17"
+  },
+  {
+    "id": "inb-005",
+    "productId": "prod-009",
+    "qty": 20,
+    "eta": "2025-01-16"
+  },
+  {
+    "id": "inb-006",
+    "productId": "prod-011",
+    "qty": 50,
+    "eta": "2025-01-19"
+  },
+  {
+    "id": "inb-007",
+    "productId": "prod-013",
+    "qty": 30,
+    "eta": "2025-01-22"
+  },
+  {
+    "id": "inb-008",
+    "productId": "prod-015",
+    "qty": 15,
+    "eta": "2025-01-24"
+  },
+  {
+    "id": "inb-009",
+    "productId": "prod-016",
+    "qty": 100,
+    "eta": "2025-01-18"
+  },
+  {
+    "id": "inb-010",
+    "productId": "prod-018",
+    "qty": 30,
+    "eta": "2025-01-21"
+  },
+  {
+    "id": "inb-011",
+    "productId": "prod-020",
+    "qty": 20,
+    "eta": "2025-01-23"
+  },
+  {
+    "id": "inb-012",
+    "productId": "prod-022",
+    "qty": 0,
+    "eta": "2025-01-26"
+  },
+  {
+    "id": "inb-013",
+    "productId": "prod-023",
+    "qty": 25,
+    "eta": "2025-01-19"
+  },
+  {
+    "id": "inb-014",
+    "productId": "prod-024",
+    "qty": 40,
+    "eta": "2025-01-20"
+  }
+]

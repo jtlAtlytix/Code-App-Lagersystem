@@ -1,0 +1,20 @@
+[
+  {
+    "id": "prod-plan-001",
+    "productId": "prod-007",
+    "qty": 50,
+    "dueDate": "2025-01-30"
+  },
+  {
+    "id": "prod-plan-002",
+    "productId": "prod-008",
+    "qty": 75,
+    "dueDate": "2025-02-02"
+  },
+  {
+    "id": "prod-plan-003",
+    "productId": "prod-016",
+    "qty": 100,
+    "dueDate": "2025-01-28"
+  }
+]
